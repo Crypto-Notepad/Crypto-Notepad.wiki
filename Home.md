@@ -1,1 +1,1 @@
-Welcome to the EncryptPad wiki!
+Welcome to the Crypto Notepad wiki!
