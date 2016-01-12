@@ -1,3 +1,6 @@
+### v0.4.1 (2016-01-12)
+* `FIXED` Bug when saving settings.
+
 ### v0.4.0 (2016-01-11)
 * `ADDED` Warning message when open "Encrypt/Decrypt" tab in Settings.  
 * `ADDED` Reset to Defaults button in Settings.  
