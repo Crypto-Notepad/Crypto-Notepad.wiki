@@ -1,5 +1,15 @@
+### v0.5.0 (2016-01-15)
+* `ADDED` Checking for update and auto-update.
+* `ADDED` New icon for app.
+* `IMPROVED` Redesigned About/Enter Key/Change Key windows.
+* `FIXED` Small fixes.
+
+***
+
 ### v0.4.1 (2016-01-12)
 * `FIXED` Bug when saving settings.
+
+***
 
 ### v0.4.0 (2016-01-11)
 * `ADDED` Warning message when open "Encrypt/Decrypt" tab in Settings.  
