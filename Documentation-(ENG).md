@@ -16,7 +16,7 @@
 If you are an experienced user, after the first launch is recommended to select settings for encryption.
 
 ###Application
-**`Associate with .cnp file extension`** - Associate app with the file extension. Allows you just click on **.cnp** file, enter the encription key and open it.
+**`Associate with .cnp file extension`** - Associate app with the file extension. Allows you just click on .cnp file, enter the encription key and open it.
 
 **`Show toolbar`** - Show/hide toolbar under the main menu.
 
