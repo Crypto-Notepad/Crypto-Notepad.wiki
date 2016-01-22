@@ -52,4 +52,4 @@
 ***
 
 ### v0.1.0 (2016-01-06)
-* First public release.
+* First public pre-release.
