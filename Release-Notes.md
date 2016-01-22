@@ -1,3 +1,13 @@
+### v0.6.0 (2016-01-22)
+* `ADDED` Release notes link in updater.
+* `ADDED` Auto-lock on minimize.
+* `ADDED` Lock icon on toolbar.
+* `IMPROVED` Rewritten "open file" function.
+* `IMPROVED` Changed app file extension to *.cnp
+* `FIXED` Bug fixes and performance improvements.
+
+***
+
 ### v0.5.0 (2016-01-15)
 * `ADDED` Checking for update and auto-update.
 * `ADDED` New icon for app.
