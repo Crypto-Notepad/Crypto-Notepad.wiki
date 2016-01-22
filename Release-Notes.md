@@ -1,3 +1,8 @@
+### v0.6.1 (2016-01-22)
+* `FIXED` Bug with changing the key.
+
+***
+
 ### v0.6.0 (2016-01-22)
 * `ADDED` Release notes link in updater.
 * `ADDED` Auto-lock on minimize.
