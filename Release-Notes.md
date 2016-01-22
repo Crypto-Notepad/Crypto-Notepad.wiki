@@ -1,6 +1,6 @@
 ### v0.6.1 (2016-01-22)
 * `FIXED` Bug with changing the key.
-
+* `FIXED` Typos.
 ***
 
 ### v0.6.0 (2016-01-22)
