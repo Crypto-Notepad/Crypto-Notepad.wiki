@@ -1,5 +1,5 @@
-## v0.6.1 RC
-- [x] catch and fix bugs
+## RC versions
+- [ ] catch and fix bugs
 - [x] fix typos
 
 ## v1.0.0
