@@ -1,7 +1,3 @@
-## RC versions
-- [x] catch and fix bugs
-- [x] fix typos
-
 ## v1.0.0
-- [ ] complete documentation
+- [x] complete documentation
 - [ ] catch and fix bugs
