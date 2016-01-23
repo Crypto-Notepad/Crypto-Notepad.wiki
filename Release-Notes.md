@@ -52,8 +52,8 @@
 
 ### v0.2.0 (2016-01-07)
 * `ADDED` New icon to show password.
-* `ADDED` changing key of opened file.
-* `ADDED` about window.
+* `ADDED` Changing key of opened file.
+* `ADDED` About window.
 * `FIXED` Small bugs.
 
 ***
