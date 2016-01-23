@@ -1,3 +1,10 @@
+### v0.6.2 (2016-01-23)
+* `ADDED` Saving the caret position in editor.
+* `FIXED` Changed the messages priority on the first launch.
+* `FIXED` Removed invalid link from about window.
+
+***
+
 ### v0.6.1 (2016-01-22)
 * `FIXED` Bug with changing the key.
 * `FIXED` Typos.
