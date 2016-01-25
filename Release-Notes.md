@@ -7,7 +7,7 @@
 * Saving wrap settings on menu item clicking.
 * Removed status panel.
 * Search panel was redesigned.
-* Fixed bugs on windows closing.
+* Fixed bug when closing window and saving file.
 * Fixed bug with empty filename.
 
 ***
