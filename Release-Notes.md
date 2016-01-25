@@ -6,6 +6,8 @@
 * Text change detection improved.
 * Saving wrap settings on menu item clicking.
 * Removed status panel.
+* Removed warning message box when open "Encrypt/Decrypt" tab in Settings.
+* Added warning notification when open "Encrypt/Decrypt" tab in Settings.
 * Search panel was redesigned.
 * Fixed bug when closing window and saving file.
 * Fixed bug with empty filename.
