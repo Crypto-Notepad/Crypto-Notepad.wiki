@@ -9,6 +9,7 @@
 * Search panel was redesigned.
 * Fixed bug when closing window and saving file.
 * Fixed bug with empty filename.
+* Changing key notifications were changed.
 
 ***
 
