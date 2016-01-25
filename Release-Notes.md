@@ -1,4 +1,5 @@
 ### v1.0.0 (Not released yet)
+* Displaying filename in title bar.
 * Saving the window state.
 * Able to open files of all formats.
 * Changed message text on windows closing.
