@@ -2,18 +2,12 @@
 * Displaying filename in title bar.
 * Saving the window state.
 * Able to open files of all formats.
-* Changed message text on windows closing.
-* Improved text change detection .
-* Saving wrap settings on menu item clicking.
+* Improved text change detection.
 * Removed status panel.
-* Removed warning message box when open "Encrypt/Decrypt" tab in Settings.
-* Added warning notification when open "Encrypt/Decrypt" tab in Settings.
-* Changing key notifications were changed.
 * Search panel was redesigned.
-* Fixed bug when closing window and saving file.
 * Fixed bug with empty filename.
 * Fixed bug with the search panel.
-* Minor bug fixes.
+* Various bug fixes and improvements.
 
 ***
 
