@@ -12,6 +12,7 @@
 * Search panel was redesigned.
 * Fixed bug when closing window and saving file.
 * Fixed bug with empty filename.
+* Fixed bug with the search panel.
 * Minor bug fixes.
 
 ***
