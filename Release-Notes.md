@@ -1,4 +1,4 @@
-### v1.0.0 (Not released yet)
+### v1.0.0 (2016-01-28)
 * Displaying filename in title bar.
 * Saving the window state.
 * Able to open files of all formats.
