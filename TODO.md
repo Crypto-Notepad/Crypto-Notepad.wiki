@@ -1,4 +1,2 @@
-## v1.0.0
-- [x] complete documentation
-- [x] catch and fix bugs
-- [x] release
+## v1.0.1
+- [ ] GPG support
