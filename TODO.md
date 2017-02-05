@@ -1,6 +1,8 @@
 ## v1.0.1
 - [ ] Drag and Drop support
-- [ ] Detect URLs and mailto: links
+- [ ] Highlight URLs and mailto: links
+- [ ] Auto save on lock
+- [ ] Change text selection behavior
 
 ## v1.0.2
 - [ ] GPG support
