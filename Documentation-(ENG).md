@@ -4,6 +4,15 @@ After first launch you will see a message asking you to take the salt from the M
 #Main window
 Main interface is the similar as default windows notepad. For open/save file and other actions you can use menu or toolbar.
 
+#URLs/email links
+App has support hyperlinks.<br>
+URLs pattern:<br>
+`www.sigmanor.pp.ua`<br>
+`http://sigmanor.pp.ua`<br>
+
+eMail pattern:<br>
+`mailto:sigmanor@gmail.com`
+
 #Settings
 
 ###Fonts and Colors
@@ -35,3 +44,5 @@ Main interface is the similar as default windows notepad. For open/save file and
 **`Enable auto-update`** - Enable/disable automatic check for updates at startup.
 
 **`Auto-lock on minimize`** - Enable/disable auto-lock app on minimize.
+
+**`Auto-save on lock`** - Enable/disable auto-saving file on lock.
