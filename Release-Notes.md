@@ -1,3 +1,9 @@
+### v1.1.0 (2017-02-10)
+* Drag and Drop support. [#2](https://github.com/Sigmanor/Crypto-Notepad/issues/2)
+* Highlight URLs and mailto: links. [#3](https://github.com/Sigmanor/Crypto-Notepad/issues/3)
+* Auto save on lock.
+* Change text selection behavior.
+
 ### v1.0.0 (2016-01-28)
 * Displaying filename in title bar.
 * Saving the window state.
