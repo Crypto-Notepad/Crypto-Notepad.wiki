@@ -5,4 +5,5 @@
 - [x] Change text selection behavior
 
 ## v1.2.0
-- [ ] GPG support [#1](https://github.com/Sigmanor/Crypto-Notepad/issues/1)
+- [ ] ? GPG support [#1](https://github.com/Sigmanor/Crypto-Notepad/issues/1)
+- [ ] Tabs support
