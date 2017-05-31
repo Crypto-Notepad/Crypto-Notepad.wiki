@@ -1,3 +1,6 @@
+### v1.1.1 (2017-05-31)
+* Fixed [#6](https://github.com/Sigmanor/Crypto-Notepad/issues/6)
+
 ### v1.1.0 (2017-02-10)
 * Drag and Drop support. [#2](https://github.com/Sigmanor/Crypto-Notepad/issues/2)
 * Highlight URLs and mailto: links. (Hold SHIFT key to open links) [#3](https://github.com/Sigmanor/Crypto-Notepad/issues/3)
