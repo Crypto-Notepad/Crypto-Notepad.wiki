@@ -1,3 +1,8 @@
+### v1.1.2 (2018-02-17)
+* Fixed [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
+
+***
+
 ### v1.1.1 (2017-05-31)
 * Fixed [#6](https://github.com/Sigmanor/Crypto-Notepad/issues/6)
 
