@@ -1,5 +1,5 @@
 ## v1.1.2
-- [ ] [BUG] Text cursor (caret) is changing position when I'm saving file [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
+- [ ] [BUG] Text cursor (caret) is changing position on file saving [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
 
 ## v1.2.0
 - [ ] Tabs support [#4](https://github.com/Sigmanor/Crypto-Notepad/issues/4)
