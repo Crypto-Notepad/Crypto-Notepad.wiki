@@ -1,1 +1,1 @@
-Migrate guide from v1.*.* to 2.0.0
+Migrate guide from v1.1.2 to 2.0.0
