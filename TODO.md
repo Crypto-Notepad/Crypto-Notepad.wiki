@@ -1,10 +1,4 @@
-## v1.1.2
-- [x] [BUG] Text cursor (caret) is changing position on file saving [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
-
-## v1.2.0
+## v2.0.0 (september/october 2018)
 - [ ] Tabs support [#4](https://github.com/Sigmanor/Crypto-Notepad/issues/4)
-- [ ] Encrypt user.settings
-
-## v1.3.0
-- [ ] ? GPG support [#1](https://github.com/Sigmanor/Crypto-Notepad/issues/1)
-- [ ] ? Blowfish or/and SHA-3 support. [#5](https://github.com/Sigmanor/Crypto-Notepad/issues/5)
+- [ ] Make encryption algorithms more safely [#7](https://github.com/Sigmanor/Crypto-Notepad/issues/7)
+- [ ] Move project to [own company](https://github.com/Crypto-Notepad).
