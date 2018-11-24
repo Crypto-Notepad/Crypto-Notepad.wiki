@@ -1,3 +1,12 @@
+### v1.1.3 (2018-11-24)
+* Fixed a minor grammar mistakes.
+* Randomized initialization vectors.
+* Salt now stored as metadata. <br>
+
+_Thank for release to - [h5p9sl](https://github.com/h5p9sl)_
+
+***
+
 ### v1.1.2 (2018-02-17)
 * Fixed [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
 
