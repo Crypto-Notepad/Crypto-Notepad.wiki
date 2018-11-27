@@ -5,7 +5,7 @@
 
 _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 
-**Important. If you can't open previously encrypted file, just decrypt it in older version, and encrypt in new version, sorry for the inconvenience.**
+**Important. If you can't open previously encrypted file, just decrypt it in older version, and encrypt in new version, sorry for the trouble.**
 
 ***
 
