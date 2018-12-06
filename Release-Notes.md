@@ -1,6 +1,6 @@
 ### v1.2.0
 * Added backward compatibility for older files without metadata.
-* Program now randomizes 64-byte-long salt when saving files ( by default ).
+* Program now randomizes 64-byte-long salt when saving files (by default).
 * Program now encrypts encryption key when not in use. 
 * Use RijindaelManaged.GenerateIV method instead of manually generating random IV. <br>
 
