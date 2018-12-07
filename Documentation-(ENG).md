@@ -42,3 +42,9 @@ Main interface is the similar as default windows notepad. For open/save file and
 | Enable auto-update | Enable/disable automatic check for updates at startup |
 | Auto-lock on minimize | Enable/disable auto-lock app on minimize |
 | Auto-save on lock | Enable/disable auto-saving file on lock |
+
+## Screenshots
+![main windows](https://i.imgur.com/OsA9qIR.png)
+![about windows](https://i.imgur.com/jW5Kjar.png)
+![settings windows](https://i.imgur.com/ZhaRppx.png)
+
