@@ -1,5 +1,5 @@
 ## Settings file
-All setting are stored in "CryptoNotepad.settings". This file will be created after first launch, and will be stored near the "Crypto Notepad.exe". 
+All setting are stored in `CryptoNotepad.settings`. This file will be created after first launch, and will be stored near the `Crypto Notepad.exe`. 
 
 ## Main window
 Main interface is the similar as default windows notepad. For open/save file and other actions you can use menu or toolbar.
