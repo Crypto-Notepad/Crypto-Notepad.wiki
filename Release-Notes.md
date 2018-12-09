@@ -1,3 +1,10 @@
+### v1.2.1 (2018-12-12)
+* Added support of [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) feature.
+* Changed eye icon behavior. 
+* Minor design changes in `Settings` windows.<br>
+
+***
+
 ### v1.2.0 (2018-12-08)
 * Added backward compatibility for older files without metadata.
 * Program now randomizes 64-byte-long salt when saving files (by default).
