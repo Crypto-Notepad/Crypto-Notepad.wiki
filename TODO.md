@@ -1,4 +1,4 @@
 - [x] Make encryption algorithms more safely [#7](https://github.com/Sigmanor/Crypto-Notepad/issues/7)
-- [ ] Add app to "Send to" in context menu [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) 
+- [x] Add app to "Send to" in context menu [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) 
 - [ ] Tabs support [#4](https://github.com/Sigmanor/Crypto-Notepad/issues/4)
 - [ ] Move project to [own company](https://github.com/Crypto-Notepad).
