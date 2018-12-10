@@ -1,6 +1,7 @@
 ### v1.2.1
 * Added support of [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) feature.
 * Changed eye icon behavior. 
+* Fixed bug with empty filename field while saving/creating a file.
 * Minor design changes in `Settings` windows.<br>
 
 ***
