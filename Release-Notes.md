@@ -2,6 +2,7 @@
 * Optional integration with windows context menu [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) [#12](https://github.com/Sigmanor/Crypto-Notepad/issues/12)
 * Changed eye icon ![eye icon](https://i.imgur.com/5iz4oCx.png) behavior. 
 * Encryption key now can't be empty.
+* Now when you open a new file, filename is always empty.
 * Minor design changes in `Settings` and `Change Key` windows.
 * Changed logic of the function`Associate with *.cnp files`
 * Fixed bug with empty filename while saving existingа file or creating a new.
