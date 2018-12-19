@@ -11,6 +11,8 @@
 * Fixed [#14](https://github.com/Sigmanor/Crypto-Notepad/issues/14)
 * Added new bugs :smile: <br>
 
+_Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
+
 ***
 
 ### v1.2.0 (2018-12-08)
