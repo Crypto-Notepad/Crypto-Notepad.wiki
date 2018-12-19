@@ -5,7 +5,7 @@
 * Now when you open a new file, filename is always empty.
 * Minor design changes in `Settings` and `Change Key` windows.
 * Changed logic of the function`Associate with *.cnp files`
-* Fixed bug with empty filename while saving existingа file or creating a new.
+* Fixed bug with empty filename while saving existing file or creating a new.
 * Fixed incorrect work of the `Auto save on lock` function.
 * Fixed [#13](https://github.com/Sigmanor/Crypto-Notepad/issues/13)
 * Fixed [#14](https://github.com/Sigmanor/Crypto-Notepad/issues/14)
