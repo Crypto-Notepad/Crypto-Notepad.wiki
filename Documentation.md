@@ -29,7 +29,7 @@ Main interface is the similar as default windows notepad. For open/save file and
 
 | Parameter | Description |
 | ------ | ------ |
-| Hash algorithm | Can be either SHA1/SH256/SH384/SH512/MD5 |
+| Hash algorithm | Can be either SHA1/SHA256/SHA384/SHA512/MD5 |
 | Key size | Can be either 128/192/256 |
 | Password iterations | How many times the algorithm is executed on the text |
 
