@@ -7,6 +7,7 @@
 * Added icons to the main menu (optional).
 * Able to make toolbar color like editor background color.
 * Fixed bug when `Change Key` and `Lock` toolbar icons was inactive.
+* Changed settings window.
 * ...
 
 ***For developers***
