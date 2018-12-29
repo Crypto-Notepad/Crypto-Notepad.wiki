@@ -3,6 +3,10 @@
 * Fixed [#18](https://github.com/Sigmanor/Crypto-Notepad/issues/18)
 * Added `Redo` function in to editor.
 * Reworked `Undo` function.
+* Changed toolbar icons (http://p.yusukekamiyamane.com/)
+* Added icons to the main menu (optional).
+* Able to make toolbar color like editor background color.
+* Fixed bug when `Change Key` and `Lock` toolbar icons was inactive.
 * ...
 
 ***For developers***
