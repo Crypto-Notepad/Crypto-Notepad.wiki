@@ -1,26 +1,29 @@
-### v1.4.0 (not yet released)
-* Fixed [#17](https://github.com/Sigmanor/Crypto-Notepad/issues/17)
-* Fixed [#18](https://github.com/Sigmanor/Crypto-Notepad/issues/18)
-* Added `Redo` function in to editor.
-* Reworked `Undo` function.
-* Changed all icons (http://p.yusukekamiyamane.com/)
-* Added icons to the main menu (optional).
+## unreleased
+### ADDED
+* `Redo` function in the editor.
+* New icons (http://p.yusukekamiyamane.com/)
+* Icons in the main menu (optional).
 * Able to make toolbar color like editor background color.
-* Fixed bug when `Change Key` and `Lock` toolbar icons was inactive.
-* Changed settings window.
-* ...
 
-***For developers***
+### FIXED
+* Vertical scroll bar position [#17](https://github.com/Sigmanor/Crypto-Notepad/issues/17)
+* `Right-to-left reading` work incorrect [#18](https://github.com/Sigmanor/Crypto-Notepad/issues/18)
+* `Change Key` and `Lock` toolbar icons was inactive.
+
+### IMPROVED
+* `Undo` function.
+* Settings window.
+
+### For developers
 * Added debug menu.
 * Source code now is more readable.
 * Source code now is grouped by sections.
 * All elements and variables now have more clear names (no more `button1` `textBox2` names and etc).
 * Сhanged work logic of most functions.
-* ...
 
 ***
 
-### v1.3.0 (2018-12-20)
+## v1.3.0 (2018-12-20)
 * Optional integration with windows context menu [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) [#12](https://github.com/Sigmanor/Crypto-Notepad/issues/12)
 * Changed eye icon ![eye icon](https://i.imgur.com/5iz4oCx.png) behavior. 
 * Encryption key now can't be empty.
