@@ -13,7 +13,9 @@
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Source code now is grouped by sections.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") All elements and variables now have more clear names (no more `button1` `textBox2` names and etc).
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Сhanged work logic of most functions.
-* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Project was moved to own [company ](https://github.com/Crypto-Notepad) 
+* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Project was moved to own [company](https://github.com/Crypto-Notepad)
+* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Updater was moved to own [repo](https://github.com/Crypto-Notepad/Updater) 
+
 
 ## v1.3.0 (2018-12-20)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Optional integration with windows context menu [#11](https://github.com/Sigmanor/Crypto-Notepad/issues/11) [#12](https://github.com/Sigmanor/Crypto-Notepad/issues/12)
