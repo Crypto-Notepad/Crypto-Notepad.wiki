@@ -1,2 +1,2 @@
 - [ ] Tabs support [#4](https://github.com/Sigmanor/Crypto-Notepad/issues/4)
-- [ ] Move project to [own company](https://github.com/Crypto-Notepad).
+- [x] Move project to [own company](https://github.com/Crypto-Notepad).
