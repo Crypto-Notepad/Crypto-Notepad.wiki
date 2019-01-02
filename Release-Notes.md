@@ -40,7 +40,7 @@
 
 _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 
-**Important. If If you used the `Associate with *.cnp files` after this update you need to re-enable this function.**
+**Important. If If you using the `Associate with *.cnp files` after this update you need to re-enable this function.**
 
 ## v1.2.0 (2018-12-08)
 ### ADDED
