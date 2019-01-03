@@ -10,7 +10,6 @@
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Settings window.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Added debug menu.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Source code now is more readable.
-* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Source code now is grouped by sections.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") All elements and variables now have more clear names (no more `button1` `textBox2` names and etc).
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Сhanged work logic of most functions.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Project was moved to own [company](https://github.com/Crypto-Notepad)
