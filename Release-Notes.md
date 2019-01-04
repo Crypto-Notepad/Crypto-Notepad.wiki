@@ -6,6 +6,7 @@
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Vertical scroll bar position shifted [#17](https://github.com/Sigmanor/Crypto-Notepad/issues/17)
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") `Right-to-left reading` work incorrect [#18](https://github.com/Sigmanor/Crypto-Notepad/issues/18)
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") `Change Key` and `Lock` toolbar icons was inactive.
+* ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Returned missing backward compatibility for decryption with custom salt.
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") `Undo` function for editor.
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Settings window.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Added debug menu.
