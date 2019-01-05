@@ -1,11 +1,10 @@
 ***
 
-### `Status - Active development`
+### `Passive`
 
 ***
 
-### Here you can read about projects statuses
-1. Active development - Adding new features, improve existing, fixing bugs
-1. Passive development - Improve existing features, fixing bugs
-1. Only bug fixes - Only fixing critical bugs
-1. Frozen - No any action with project
+### Possible project statuses
+1. Active - Development is in full swing. Adding new features, improving existing features, fixing bugs
+1. Passive - Only bugs fixing. No adding new features or improve existing.
+1. Frozen - Project is retired.
