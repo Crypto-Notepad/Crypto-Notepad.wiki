@@ -1,0 +1,1 @@
+Copyright © 2019 Sigmanor All rights reserved.
