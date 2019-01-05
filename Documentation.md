@@ -85,6 +85,6 @@ All setting are stored in `CryptoNotepad.settings`. This file will be created af
 
 ## Screenshots
 
-![main windows](https://i.imgur.com/6Ru5yPS.png)
+![main windows](https://i.imgur.com/6Ru5yPS.png)<br>
+![about windows](https://i.imgur.com/4WEAswE.png)<br>
 ![settings windows](https://i.imgur.com/2xGhYCx.png)
-![about windows](https://i.imgur.com/4WEAswE.png)
