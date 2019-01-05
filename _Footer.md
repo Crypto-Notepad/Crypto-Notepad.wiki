@@ -1,1 +1,1 @@
-Copyright © 2019 Sigmanor All rights reserved.
+Copyright © 2019 [Sigmanor](https://sigmanor.net/) All rights reserved.
