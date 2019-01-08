@@ -44,7 +44,7 @@ Main interface is the similar as default windows notepad. For open/save file and
 To open the link just left-click while holding down the `Shift` button on keyboard
 
 ## Settings file
-All setting are stored in `CryptoNotepad.settings` file. This file will be created after first launch, and will be stored near the `Crypto Notepad.exe`. 
+All setting are stored in `CryptoNotepad.settings` file. It will be created after first launch, and will be stored near the executable file. 
 
 ## Settings
 
