@@ -122,4 +122,4 @@ _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed")   Small bug fixes.
 
 ## v0.1.0 (2016-01-06)
-* First public release.
+* * ![dev](https://i.imgur.com/pYoi5v3.png "dev") First public release.
