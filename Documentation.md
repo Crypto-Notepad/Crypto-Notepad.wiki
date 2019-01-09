@@ -1,5 +1,5 @@
 ## Main window
-Main interface is the similar as default windows notepad. For open/save file and other actions you can use menu, toolbar or hotkeys.
+Main interface similar to default windows notepad. For open/save file and other actions you can use menu, toolbar or hotkeys.
 
 ## Hotkeys
 
