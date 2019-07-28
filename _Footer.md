@@ -1,1 +1,1 @@
-Created by [Sigmanor](https://sigmanor.net/)
+Created with ❤️ by [Sigmanor](https://sigmanor.net/)
