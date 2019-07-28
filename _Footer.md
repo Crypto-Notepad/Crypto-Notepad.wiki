@@ -1,1 +1,1 @@
-Copyright © 2019 [Sigmanor](https://sigmanor.net/) All rights reserved.
+Created by [Sigmanor](https://sigmanor.net/)
