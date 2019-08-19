@@ -1,2 +1,9 @@
-![Chill](https://media3.giphy.com/media/xT1R9MyOQLEB2WY6Oc/giphy.gif?cid=3640f6095c360f98696e516b4908f188)
+## v1.5.0
+
+- [ ] Add line numbers to editor [#23](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/23)
+- [ ] Add able to deactivate functionality of "Insert" keyboard button (?)
+- [x] Fix bug with wrong behavior after trying to close app [#22](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/22)
+- [x] Add able to Drag & Drop file on executable to open it [#19](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/19)
+- [ ] Add [release notes](https://github.com/Crypto-Notepad/Crypto-Notepad/wiki/Release-Notes)
+- [ ] Add FAQ to documentation
 
