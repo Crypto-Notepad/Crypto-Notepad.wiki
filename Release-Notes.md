@@ -1,3 +1,18 @@
+## v1.5.0 (2019-08-27)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") Drag & Drop file on executable to open it [#19](https://github.com/Sigmanor/Crypto-Notepad/issues/19)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") Line numbers panel in editor [#23](https://github.com/Sigmanor/Crypto-Notepad/issues/23)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") Saving in settings `Custom colors` values from color picker [#24](https://github.com/Sigmanor/Crypto-Notepad/issues/24)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") Deactivating functionality of `Insert` keyboard button [#25](https://github.com/Sigmanor/Crypto-Notepad/issues/25)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") TAB button functionality in editor.
+* ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Minor design changes.
+* ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Wrong behavior after try to close app [#22](https://github.com/Sigmanor/Crypto-Notepad/issues/22)
+* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Migrating to `Visual Studio Community 2019`.
+* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Removed unused code.
+* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Added new string for `Debug`
+
+
+
+
 ## v1.4.0 (2019-01-08)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") `Redo` function in the editor.
 * ![added](https://i.imgur.com/fFw9vd1.png "added") New icons (http://p.yusukekamiyamane.com/)
