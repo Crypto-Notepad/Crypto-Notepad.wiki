@@ -100,7 +100,7 @@ All setting are stored in `CryptoNotepad.settings` file. It will be created afte
 ### FAQ
 * Where is the tab support? Why [#4](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/4) issue does not implementing for a very long time?
 <br>`The project was originally planned without the tabs support, and at this stage of development, it is very difficult to implement this feature. Therefore, the development of this feature has been suspended so far.`
-* Why is the project being developed very slowly, and new features implemented for a very long time?
+* Why updates is so infrequently?
 <br>`At this development stage app works well, has rich functionality, and does not have critical bugs or functions that must be implemented ASAP. Therefore, there is no need to release updates frequently.`
 
 
