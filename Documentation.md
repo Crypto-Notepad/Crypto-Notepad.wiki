@@ -55,7 +55,6 @@ All setting are stored in `CryptoNotepad.settings` file. It will be created afte
 | Font size | Editor font size |
 | Font color | Editor font color |
 | Background color | Editor background color |
-| Highlights color | Color used to highlight text while searching in the editor|
 | Insert key | Enable/Disable **Ins** key functionality|
 
 ### Main // Line Numbers
@@ -107,6 +106,6 @@ All setting are stored in `CryptoNotepad.settings` file. It will be created afte
 
 ## Screenshots
 
-![main windows](https://i.imgur.com/6Ru5yPS.png)<br>
+![main windows](https://i.imgur.com/Pcw70zC.png)<br>
 ![about windows](https://i.imgur.com/F9ymmnd.png)<br>
-![settings windows](https://i.imgur.com/7Ly3gzn.png)
+![settings windows](https://i.imgur.com/bqMs5K3.png)
