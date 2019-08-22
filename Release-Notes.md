@@ -7,6 +7,7 @@
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Text search. Now it more like in windows notepad.
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Minor design changes.
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Wrong behavior after try to close app [#22](https://github.com/Sigmanor/Crypto-Notepad/issues/22)
+* ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Fixed bug with incorrect file name.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Migrating to `Visual Studio Community 2019`.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Removed unused code.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Added new string for `Debug`
