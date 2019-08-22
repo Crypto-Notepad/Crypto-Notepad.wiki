@@ -7,4 +7,5 @@
 - [x] Add able to deactivate functionality of "Insert" keyboard button [#25 ](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/25)
 - [x] Add [release notes](https://github.com/Crypto-Notepad/Crypto-Notepad/wiki/Release-Notes)
 - [x] Add FAQ to documentation // update documentation
+- [ ] Change text search function. Make it look like in the windows notepad (without highlighting all found text)
 
