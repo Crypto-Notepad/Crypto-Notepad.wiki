@@ -1,4 +1,4 @@
-## v1.5.0 (2019-08-27)
+## v1.5.0 (2019-08-28)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Drag & Drop file on executable to open it [#19](https://github.com/Sigmanor/Crypto-Notepad/issues/19)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Line numbers panel in editor [#23](https://github.com/Sigmanor/Crypto-Notepad/issues/23)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Saving in settings `Custom colors` values from color picker [#24](https://github.com/Sigmanor/Crypto-Notepad/issues/24)
