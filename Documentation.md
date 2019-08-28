@@ -77,7 +77,7 @@ All setting are stored in `CryptoNotepad.settings` file. It will be created afte
 | Auto lock on minimize | Enable/disable auto-lock app on minimize |
 | Auto check updates | Enable/disable automatic check for updates at startup |
 | Auto save on lock | Enable/disable auto-saving file on lock |
-| Menu icons | Enable icons in main menu |
+| Menu icons | Enable icons in the main menu |
 | Show toolbar | Show/hide toolbar under the main menu |
 | Chameleon toolbar | Make toolbar color like editor background color |
 
