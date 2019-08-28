@@ -11,7 +11,7 @@
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Many minor bugs. Added new bugs (not on purpose).
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Migrated to `Visual Studio Community 2019`.
 * ![dev](https://i.imgur.com/pYoi5v3.png "dev") Removed unused code.
-* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Added new string for `Debug`
+* ![dev](https://i.imgur.com/pYoi5v3.png "dev") Added new string for `Debug`.
 
 
 
