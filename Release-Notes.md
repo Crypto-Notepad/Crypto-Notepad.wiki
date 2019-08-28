@@ -2,7 +2,7 @@
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Drag & Drop file on executable to open it [#19](https://github.com/Sigmanor/Crypto-Notepad/issues/19)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Line numbers panel in editor [#23](https://github.com/Sigmanor/Crypto-Notepad/issues/23)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Saving in settings `Custom colors` values from color picker [#24](https://github.com/Sigmanor/Crypto-Notepad/issues/24)
-* ![added](https://i.imgur.com/fFw9vd1.png "added") Deactivating functionality of `Insert` keyboard button [#25](https://github.com/Sigmanor/Crypto-Notepad/issues/25)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") Able to disable functionality of `Insert` keyboard button [#25](https://github.com/Sigmanor/Crypto-Notepad/issues/25)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") TAB button functionality in editor.
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Text search. Now it more like in windows notepad.
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Minor design changes.
