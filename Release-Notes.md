@@ -1,4 +1,4 @@
-## v1.5.0 (2019-08-30)
+## v1.5.1 (2019-08-30)
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Bug with scrolling down in editor [#26](https://github.com/Sigmanor/Crypto-Notepad/issues/26)
 
 ## v1.5.0 (2019-08-28)
