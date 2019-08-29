@@ -1,3 +1,6 @@
+## v1.5.0 (2019-08-30)
+* ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Bug with scrolling down in editor [#26](https://github.com/Sigmanor/Crypto-Notepad/issues/26)
+
 ## v1.5.0 (2019-08-28)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Drag & Drop file on executable to open it [#19](https://github.com/Sigmanor/Crypto-Notepad/issues/19)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Line numbers panel in editor [#23](https://github.com/Sigmanor/Crypto-Notepad/issues/23)
