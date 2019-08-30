@@ -1,4 +1,5 @@
 ## v1.5.1 (2019-08-30)
+* ![added](https://i.imgur.com/fFw9vd1.png "added") Notification in window title bar when file saved.
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Bug with scrolling down in editor [#26](https://github.com/Sigmanor/Crypto-Notepad/issues/26)
 * ![fixed](https://i.imgur.com/BzO95GY.png "fixed") Text glitches in editor after file save [#27](https://github.com/Sigmanor/Crypto-Notepad/issues/27)
 
