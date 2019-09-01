@@ -1,1 +1,4 @@
-<img src="https://camo.githubusercontent.com/d34d17569ad0301b1e4026f0db0dad08547b116e/68747470733a2f2f6d65646961332e67697068792e636f6d2f6d656469612f78543152394d794f514c4542325759364f632f67697068792e6769663f6369643d3336343066363039356333363066393836393665353136623439303866313838" alt="Chill" data-canonical-src="https://media3.giphy.com/media/xT1R9MyOQLEB2WY6Oc/giphy.gif?cid=3640f6095c360f98696e516b4908f188">
+- [ ] Add status panel to the bottom of editor, it will be contain different information, like number of lines, text length etc.
+- [ ] Save value of **Right-to-Left** setting.
+- [ ] Add paddings to editor and add able to save padding values.
+- [ ] Disable whole word selection with mouse in editor.
