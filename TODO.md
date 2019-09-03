@@ -4,3 +4,4 @@
 - [ ] Disable whole word selection with mouse in editor.
 - [ ] Add information message when connection is lost while checking updates.
 - [ ] Rework logic of applying app settings.
+- [ ] Move project to [ScintillaNET](https://github.com/jacobslusser/ScintillaNET).
