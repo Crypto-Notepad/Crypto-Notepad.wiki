@@ -10,5 +10,5 @@
 - [ ] Change interface of **Settings** tab (because of too many settings).
 
 ## v2.0.0
-- [ ] Move project to [ScintillaNET](https://github.com/jacobslusser/ScintillaNET).
+- [ ] Move project to [ScintillaNET](https://github.com/jacobslusser/ScintillaNET). (?)
 - [ ] Finally, implement tabs [#4](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/4)
