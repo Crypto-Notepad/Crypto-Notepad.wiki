@@ -1,9 +1,7 @@
-## v1.5.2 (Due by December 31, 2019)
+## v1.6.0 (Due by December 31, 2019)
 - [ ] Add information message when connection is lost while checking updates.
 - [ ] Disable whole word selection with mouse in editor.
 - [ ] Save value of the **Right-to-Left** setting.
-
-## v1.6.0 (Due by February 29, 2020)
 - [ ] Add status panel to the bottom of editor, it will be contain the different information, like number of lines, text length etc.
 - [ ] Add paddings to editor and add able to change the values.
 - [ ] Rework logic of applying app settings.
