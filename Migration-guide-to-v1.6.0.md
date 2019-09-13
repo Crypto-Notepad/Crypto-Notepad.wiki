@@ -1,1 +1,1 @@
-In progress.
+This guide will be relevant after updating to v1.6.0
