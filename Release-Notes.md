@@ -6,7 +6,7 @@
 * ![added](https://i.imgur.com/fFw9vd1.png "added") More style settings for line numbers
 * ![added](https://i.imgur.com/fFw9vd1.png "added") More style settings for toolbar
 * ![added](https://i.imgur.com/fFw9vd1.png "added") More style settings for search panel
-* ![added](https://i.imgur.com/fFw9vd1.png "added") More style settings for editor
+* ![added](https://i.imgur.com/fFw9vd1.png "added") More style settings for editor font
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Able to hide main menu
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Disabled whole word selection with mouse in editor [#29](https://github.com/Sigmanor/Crypto-Notepad/issues/29)
 * ![improved](https://i.imgur.com/ZHV6sPI.png "improved") Design of `Settings` window [#33](https://github.com/Sigmanor/Crypto-Notepad/issues/33)
