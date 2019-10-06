@@ -18,7 +18,7 @@
 ## v1.5.1 (2019-08-30)
 * `added` Notification in window title bar when file saved.
 * `fixed` Bug with scrolling down in editor [#26](https://github.com/Sigmanor/Crypto-Notepad/issues/26)
-* `fixed` Text glitches in editor after file save [#27](https://github.com/Sigmanor/Crypto-Notepad/issues/27)
+* `fixed` Text glitches in editor after file saving [#27](https://github.com/Sigmanor/Crypto-Notepad/issues/27)
 
 ## v1.5.0 (2019-08-28)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Drag & Drop file on executable to open it [#19](https://github.com/Sigmanor/Crypto-Notepad/issues/19)
