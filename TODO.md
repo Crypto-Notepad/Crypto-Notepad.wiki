@@ -5,7 +5,8 @@
 - [x] Add status panel to the bottom of editor, it will be contain the different information, like number of lines, text length etc. Similar to notepad ++.
 - [x] Add paddings to editor. Maybe add able to change the values.
 - [x] Rework logic of applying app settings.
-- [x] Change interface of **Settings** tab (because of too many settings).
+- [x] Change interface of **Settings** tab (because of too many settings)
+- [ ] Update the documentation
 - [ ] Release
 
 ## v2.0.0
