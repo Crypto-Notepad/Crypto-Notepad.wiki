@@ -4,7 +4,7 @@
 * Remembering value of the **Right-to-Left** setting [#30](https://github.com/Sigmanor/Crypto-Notepad/issues/30)
 * Added status panel in the bottom of window [#31](https://github.com/Sigmanor/Crypto-Notepad/issues/31)
 * Able to enable old icons in **Toolbar** [#34](https://github.com/Sigmanor/Crypto-Notepad/issues/34)
-* More style settings
+* Added many style settings
 * Able to hide main menu
 * Disabled whole word selection with mouse in editor [#29](https://github.com/Sigmanor/Crypto-Notepad/issues/29)
 
