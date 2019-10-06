@@ -12,11 +12,11 @@
 * Disabled whole word selection with mouse in editor [#29](https://github.com/Sigmanor/Crypto-Notepad/issues/29)
 
 ## Improvements
-* Design of `Settings` window [#33](https://github.com/Sigmanor/Crypto-Notepad/issues/33)
-* Design of `About` window 
+* Completely changed navigation and design of of `Settings` window  [#33](https://github.com/Sigmanor/Crypto-Notepad/issues/33)
+* Minor design changes in `About` window 
 
 ## Bug fixing
-* Missing information message when connection is lost while checking updates [#28](https://github.com/Sigmanor/Crypto-Notepad/issues/28)
+* Added missing information message when connection is lost while checking updates [#28](https://github.com/Sigmanor/Crypto-Notepad/issues/28)
 
 ## v1.5.1 (2019-08-30)
 * ![added](https://i.imgur.com/fFw9vd1.png "added") Notification in window title bar when file saved.
