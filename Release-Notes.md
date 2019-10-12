@@ -7,7 +7,7 @@
 * Able to customize left-padding in the editor [#32](https://github.com/Sigmanor/Crypto-Notepad/issues/32)
 * Able to enable old icons in **Toolbar** [#34](https://github.com/Sigmanor/Crypto-Notepad/issues/34)
 * Able to hide app to tray (while minimize or closing) [#35](https://github.com/Sigmanor/Crypto-Notepad/issues/35)
-* Able to make main window always on top of all other windows [#36](https://github.com/Sigmanor/Crypto-Notepad/issues/36)
+* Able to make app window always on top of all other windows [#36](https://github.com/Sigmanor/Crypto-Notepad/issues/36)
 * Added many style settings.
 * Able to hide main menu.
 
