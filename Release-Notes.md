@@ -9,7 +9,7 @@
 * Able to hide app to tray (while minimize or closing) [#35](https://github.com/Sigmanor/Crypto-Notepad/issues/35)
 * Able to make app window always on top of all other windows [#36](https://github.com/Sigmanor/Crypto-Notepad/issues/36)
 * Added many style settings.
-* Added placeholders for text fields in **Change Key** and **Encryption key** windows
+* Added placeholders for text fields in **Change Key** and **Encryption key** windows.
 * Able to hide main menu.
 
 ### Improvements
