@@ -10,7 +10,7 @@
 * Able to make app window always on top of all other windows [#36](https://github.com/Sigmanor/Crypto-Notepad/issues/36)
 * Single Instance [#37](https://github.com/Sigmanor/Crypto-Notepad/issues/37)
 * Added setting to display border around the editor.
-* Added placeholders for text fields in **Change Key** and **Encryption key** windows.
+* Added placeholders for text fields with passwords.
 * Able to hide **Close button** in toolbar.
 * Added border setting for **Search panel**.
 * Able to hide main menu.
