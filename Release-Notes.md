@@ -1,4 +1,4 @@
-## v1.6.0 (november)
+## v1.6.0 (2019-11-20)
 
 ### New features
 * Disabled whole word selection with mouse in editor [#29](https://github.com/Sigmanor/Crypto-Notepad/issues/29)
