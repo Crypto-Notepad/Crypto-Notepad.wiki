@@ -1,1 +1,1 @@
-This guide will be relevant after updating to v1.6.0
+After update to v1.6.0 all visual settings will be lost. But you still can open `Crypto Notepad.settings` file and copy necessary parameters. Old parameters starts from capital letter.
