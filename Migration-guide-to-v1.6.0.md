@@ -9,3 +9,4 @@ Later I will post all parameters with description, for easy use.
 | Old name | New name | Description |
 | ------ | ------ | ------ |
 | RichBackColor | editorBackColor | Editor background color |
+| RichForeColor | editroFontColor | Editor fonr color |
