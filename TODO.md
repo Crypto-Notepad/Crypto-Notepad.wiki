@@ -1,2 +1,2 @@
 - [ ] Move project to [ScintillaNET](https://github.com/jacobslusser/ScintillaNET).
-- [ ] Finally, implement tabs [#4](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/4)
+- [ ] Implement tabs [#4](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/4)
