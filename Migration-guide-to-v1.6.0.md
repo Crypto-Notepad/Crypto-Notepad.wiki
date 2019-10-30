@@ -10,3 +10,4 @@ Later I will post all parameters with description, for easy use.
 | ------ | ------ | ------ |
 | RichBackColor | editorBackColor | Editor background color |
 | RichForeColor | editroFontColor | Editor fonr color |
+| ... | ... | ... |
