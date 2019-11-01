@@ -108,7 +108,7 @@ All setting are stored in `CryptoNotepad.settings` file. It will be created afte
 | Associate with *.cnp files | Associate app with the *.cnp files |
 | Show in "Send to" menu | Add app shortcut in "Send to" menu |
 
-### FAQ
+## FAQ
 * `Where is the tab support?`
 <br>The project was originally planned without the tabs support, and at this stage of development, it is very difficult to implement this feature. Therefore, the development of this feature has been suspended so far.
 * `Why updates is so infrequently?`
