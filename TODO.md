@@ -1,5 +1,7 @@
 - [ ] Add able to save file and close it, without closing the app.
 - [ ] Add password generator.
+- [ ] Add load indicator while opening the files.
+- [ ] Add support of Argon2id password hashing function.
 
 <hr>
 
