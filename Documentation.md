@@ -12,7 +12,7 @@
 ### App hotkeys ###
 | Shortcut | Description |
 | ------ | ------ |
-| F1 | Open website with documentation|
+| F1 | Open documentation|
 | Ctrl + Q | Exit app |
 | Ctrl + Alt + K | Open change key window |
 | Ctrl + L | Lock current file|
