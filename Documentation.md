@@ -7,7 +7,7 @@
 | Ctrl + N | Create new file |
 | Ctrl + O | Open new file |
 | Ctrl + S | Save opened file |
-| Ctrl + Shift + S | Save opened file with choose location |
+| Ctrl + Shift + S | Save opened file with location choosing |
 
 ### App hotkeys ###
 | Shortcut | Description |
@@ -15,7 +15,7 @@
 | F1 | Open website with documentation|
 | Ctrl + Q | Exit app |
 | Ctrl + Alt + K | Open change key window |
-| Ctrl + L | Lock app|
+| Ctrl + L | Lock current file|
 | Ctrl + Alt + S | Open settings window|
 | Ctrl + F | Open search panel |
 | Ctrl + T | Always on Top |
