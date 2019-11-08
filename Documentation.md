@@ -8,6 +8,7 @@
 | Ctrl + O | Open new file |
 | Ctrl + S | Save opened file |
 | Ctrl + Shift + S | Save opened file with location choosing |
+| Alt+ Shift + S | Save & Close opened file, without closing the app |
 
 ### App hotkeys ###
 | Shortcut | Description |
