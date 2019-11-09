@@ -1,0 +1,1 @@
+[Hotkeys](https://github.com/Crypto-Notepad/Crypto-Notepad/wiki/Documentation#hotkeys)
