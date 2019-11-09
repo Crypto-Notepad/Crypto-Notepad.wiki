@@ -1,3 +1,7 @@
+## v1.6.2 (2019-11-10)
+* `improved` Update dialog window now is centered parent.
+* `fixed` Fixed bug with wrong message in status panel when new version is available.
+
 ## v1.6.1 (2019-11-09)
 * `added` Able to hide single labels in the **Status panel**.
 * `improved` Swapped the app name and the file name in the window title.
