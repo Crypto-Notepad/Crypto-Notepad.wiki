@@ -1,7 +1,7 @@
 ## v1.6.2 (2019-11-10)
 * `improved` Update dialog window now is centered parent.
 * `improved` Added message with recommendations to "Encryption" settings tab.
-* `fixed` Fixed bug with wrong text position in title bar
+* `fixed` Fixed bug with wrong text position in title bar.
 * `fixed` Fixed bug with wrong message in status panel when new version is available.
 
 ## v1.6.1 (2019-11-09)
