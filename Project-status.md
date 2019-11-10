@@ -1,13 +1,5 @@
-***
-
-### `Suspended`
-
-***
-
-<details>
-  <summary>Possible project statuses</summary>
+## Possible project statuses
 
 * `Active` - Adding new features, improving existing features, fixing bugs.
-* `Suspended` - Only bugs fixing. No adding new features or improve existing.
+* `Suspended` - Only bug fixing, or small improvements.
 * `Retired` - Project development stopped.
-</details>
