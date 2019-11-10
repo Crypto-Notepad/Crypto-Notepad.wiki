@@ -1,7 +1,7 @@
 ## v1.6.2 (2019-11-10)
 * `improved` Update dialog window now is centered parent.
 * `improved` In "Encryption" settings tab, was added hint that contain recommended encryption values.
-* `fixed` Fixed bug with wrong text position in title bar when "Save As"
+* `fixed` Fixed bug with wrong text position in title bar when "Save As".
 * `fixed` Fixed bug with wrong message in status panel when new version is available.
 
 ## v1.6.1 (2019-11-09)
