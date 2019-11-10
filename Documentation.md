@@ -111,7 +111,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 
 ## FAQ
 * `What encryption values I need to use?`
-<br>Any value you want. I can recommend using these values - **Hash algorithm:** SHA256/SHA384/SHA512, **Key size:** 256, **Password iterations:** more than 2000000
+<br>Any value you want.  I can recommend to use these values  - **Hash algorithm:** SHA256/SHA384/SHA512, **Key size:** 256, **Password iterations:** more than 2000000
 * `Where is the tab support?`
 <br>The project was originally planned without the tabs support, and at this stage of development, it is very difficult to implement this feature. Therefore, the development of this feature has been suspended so far.
 * `Why updates is so infrequently?`
