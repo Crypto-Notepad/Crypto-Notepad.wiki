@@ -2,11 +2,12 @@
 * `added` Password generator [#42](https://github.com/Sigmanor/Crypto-Notepad/issues/42)
 * `fixed` Invalid file name on new file create [#45](https://github.com/Sigmanor/Crypto-Notepad/issues/45)
 * `fixed` New files don't saving when **Save As** & **Save** clicking [#46](https://github.com/Sigmanor/Crypto-Notepad/issues/46)
+* `fixed` Bug when did not appear save dialog on app close.
 
 ## v1.6.2 (2019-11-10)
 * `improved` Update dialog window now is centered parent.
-* `improved` In "Encryption" settings tab, was added hint that contain recommended encryption values.
-* `fixed` Fixed bug with wrong text position in title bar when "Save As".
+* `improved` In **Encryption** settings tab, was added hint that contain recommended encryption values.
+* `fixed` Fixed bug with wrong text position in title bar when **Save As**.
 * `fixed` Fixed bug with wrong message in status panel when new version is available.
 
 ## v1.6.1 (2019-11-09)
