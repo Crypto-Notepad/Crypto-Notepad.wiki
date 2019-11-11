@@ -20,6 +20,7 @@
 | Ctrl + Alt + S | Open settings window|
 | Ctrl + F | Open search panel |
 | Ctrl + T | Always on Top |
+| Ctrl + P | Password Generator |
 
 ### Editor hotkeys ###
 | Shortcut | Description |
@@ -123,8 +124,10 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 
 ## Screenshots
 
-![main windows](https://i.imgur.com/xc68Gs0.png)<br>
-![settings windows](https://i.imgur.com/Ay3cWD6.png)<br>
-![settings windows](https://i.imgur.com/OyRuTBr.png)
-![settings windows](https://i.imgur.com/qM8H5xj.png)<br>
-![about windows](https://i.imgur.com/1BBNfkQ.png)
+![main window](https://i.imgur.com/nv4vblA.png)<br>
+![settings window](https://i.imgur.com/Ay3cWD6.png)<br>
+![change key window](https://i.imgur.com/qCZ3oE0.png)
+![enter key window](https://i.imgur.com/TJain17.png)<br>
+![about window](https://i.imgur.com/6kaMQFq.png)
+
+
