@@ -1,4 +1,5 @@
-![](https://camo.githubusercontent.com/021b5e7aad9023c712ef4822031ba3107549e80a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f72656c656173652f43727970746f2d4e6f74657061642f43727970746f2d4e6f74657061642e737667)
+# Documentation ![](https://camo.githubusercontent.com/021b5e7aad9023c712ef4822031ba3107549e80a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f72656c656173652f43727970746f2d4e6f74657061642f43727970746f2d4e6f74657061642e737667)
+In this documentation was covered all aspects of the program. If you still have any questions or you have suggestions, please contact me of any convenient for you way.
 
 ## Hotkeys
 
