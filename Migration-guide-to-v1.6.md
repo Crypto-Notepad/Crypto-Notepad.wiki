@@ -1,4 +1,4 @@
-After update from v1.5.1 (and from earlier versions) to **v1.6.x** all settings will be lost. But you can open the *`Crypto Notepad.settings`* file after update, and copy the necessary parameters. 
+After update from **v1.5.1** (and from earlier versions) to **v1.6.x** all settings will be lost. But you can open the *`Crypto Notepad.settings`* file after update, and copy the necessary parameters. 
 
 Old parameters starts from a capital letter, and new parameters start with a small letter (except *`<HashAlgorithm>`*, *`<KeySize>`*, *`<PasswordIterations>`* these parameters was unchanged). 
 
