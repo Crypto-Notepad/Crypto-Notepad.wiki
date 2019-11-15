@@ -77,6 +77,10 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Background color | Status panel background color |
 | Font color | Status panel font color |
 | Visible | Status panel visibility |
+| Length | Length label visibility |
+| Lines | Lines label visibility |
+| Modified | Modified label visibility |
+| Size | Size label visibility |
 
 ### Search Panel
 
