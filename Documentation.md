@@ -31,7 +31,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Parameter | Description |
 | ------ | ------ |
 | Auto lock on minimize | Enable/disable auto-lock file on minimize |
-| Auto check updates | Enable/disable automatic check for updates at startup |
+| Auto check updates on startup | Enable/disable automatic check for updates at startup |
 | Main menu | Main menu visibility |
 | Menu icons | Main menu icons visibility |
 | Minimize to tray | Hide app to system tray on window minimize |
