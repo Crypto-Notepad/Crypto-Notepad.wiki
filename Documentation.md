@@ -1,7 +1,7 @@
 # ![](https://camo.githubusercontent.com/021b5e7aad9023c712ef4822031ba3107549e80a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f72656c656173652f43727970746f2d4e6f74657061642f43727970746f2d4e6f74657061642e737667)
 This guide is most complete. If you still have any questions or suggestions, please contact me of any convenient for you way.
 
-## Password generator
+## Password Generator
 ### How to open
 * From the main menu: **Tools > Password Generator**.
 * By using hotkey: **Ctrl+P**.
