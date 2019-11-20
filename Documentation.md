@@ -146,7 +146,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 ## Screenshots
 
 ![main window](https://i.imgur.com/nv4vblA.png)<br>
-![settings window](https://i.imgur.com/zc8ed3z.png)<br>
+![settings window](https://i.imgur.com/CziMCZR.png)<br>
 ![change key window](https://i.imgur.com/dAbIjb2.png)
 ![enter key window](https://i.imgur.com/4rMd4lJ.png)<br>
 ![password generator](https://i.imgur.com/SDwa7S9.png)
