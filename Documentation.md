@@ -10,7 +10,7 @@ This guide is most complete. If you still have any questions or suggestions, ple
 ### Description
 After opening the window, 11 passwords are automatically generated. You can generate password manually by clicking to **Generate** button. For the deleting all generated password you can click to the **Clear** button.
 
-### Prerequisites for generating a password
+### Required for generating a password
 * Password length must be between **8** and **128** characters long.
 * At least one character type must be selected.
 
