@@ -3,9 +3,7 @@
 * `added` Сopy all generated passwords / last generated password in list.
 * `added` Able to specify the number of generated passwords [1-1000].
 * `improved` App now correctly working on systems with **.NET Framework v4.6.1** and higher.
-* `improved` Added title icon to the **Change key** window.
 * `improved` Remembering parameters in **Password generator** window.
-* `improved` Dialog window **Delete file?** now placed in the center of the main window.
 * `improved` Minor design changes in **About** window.
 * `fixed` Bug with incorrect file name when creating a new file.
 
