@@ -1,6 +1,6 @@
 ## v1.6.4 (unreleased yet)
 * `added` Able to get (copy to clipboard) debug info by clicking to app version in **About** window.
-* `added` Сopy all generated passwords / last generated password in list.
+* `added` Сopy all generated passwords / last generated password in list by button click.
 * `added` Able to specify the number of generated passwords [1-1000].
 * `improved` App now correctly working on systems with **.NET Framework v4.6.1** and higher.
 * `improved` Remembering parameters in **Password generator** window.
