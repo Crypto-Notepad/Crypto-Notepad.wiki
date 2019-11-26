@@ -4,7 +4,7 @@
 * `added` Able to specify the number of generated passwords [1-1000].
 * `added` Remembering parameters in **Password generator** window.
 * `improved` App now correctly working on systems with **.NET Framework v4.6.1** and higher.
-* `improved` Minor design changes in **About** window.
+* `improved` Minor design changes in **About** window (For better performance while opening the window)
 * `fixed` Bug with incorrect file name when creating a new file.
 
 
