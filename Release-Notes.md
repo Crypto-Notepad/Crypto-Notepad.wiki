@@ -190,10 +190,12 @@ _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 * `fixed`  Bug with closing **Enter Key** window.
 
 ## v0.2.0 (2016-01-07)
-* `added` New icon for **show password**
-* `added` Able to change opened file encryption key.
-* `added` About window.
-* `fixed` Small bug fixes.
+### Added
+* New icon for **show password**
+* Able to change opened file encryption key.
+* About window.
+### Fixed
+* Small bug fixes.
 
 ## v0.1.0 (2016-01-06)
-* `dev` First public release.
+* First public release.
