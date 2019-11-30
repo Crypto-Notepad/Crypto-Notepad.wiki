@@ -104,7 +104,7 @@
 * **Settings** window.
 ### Fixed
 * Vertical scroll bar position shifted [#17](https://github.com/Sigmanor/Crypto-Notepad/issues/17)
-* **Right-to-left readin** work incorrect [#18](https://github.com/Sigmanor/Crypto-Notepad/issues/18)
+* **Right-to-left reading** work incorrect [#18](https://github.com/Sigmanor/Crypto-Notepad/issues/18)
 *  **Change Key** and **Lock** toolbar icons was inactive.
 * Returned missing backward compatibility for decryption with custom salt.
 * Issue when file name on Save/Open was incorrect or empty.
