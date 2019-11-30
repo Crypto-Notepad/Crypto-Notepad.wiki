@@ -1,4 +1,4 @@
-## v1.6.4 (unreleased yet)
+## v1.6.4 (2019-12-01)
 ### Added
 * Able to copy debug info to clipboard by clicking to app version in the **About** window.
 * Сopy all generated passwords / last generated password in the list.
