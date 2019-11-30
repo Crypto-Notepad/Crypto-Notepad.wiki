@@ -130,16 +130,19 @@ _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 
 ## v1.1.3 (2018-11-24)
-* `added`  Randomized initialization vectors.
-* `added` Salt now stored as metadata. 
-* `fixed` Minor grammar mistakes.
+### Added
+* Randomized initialization vectors.
+* Salt now stored as metadata. 
+### Fixed
+* Minor grammar mistakes.
 
 _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 
 **Important. If you can't open previously encrypted file, just decrypt it in older version, and encrypt in new version, sorry for the trouble.**
 
 ## v1.1.2 (2018-02-17)
-* `fixed` Text cursor (caret) is changing position on file saving [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
+### Fixed
+* Text cursor (caret) is changing position on file saving [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
 
 ## v1.1.1 (2017-05-31)
 ### Fixed
