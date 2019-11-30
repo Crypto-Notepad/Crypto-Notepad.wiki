@@ -1,13 +1,13 @@
 ## v1.6.4 (unreleased yet)
 ### Added
-* Able to copy debug info to clipboard by clicking to app version in **About** window.
-* Сopy all generated passwords / last generated password in list.
-* Able to specify the number of generated passwords [1-1000].
-* Remembering parameters in **Password generator** window.
+* Able to copy debug info to clipboard by clicking to app version in the **About** window.
+* Сopy all generated passwords / last generated password in the list.
+* Able to specify the number of the generated passwords [1-1000].
+* Remembering parameters in the **Password generator** window.
 ### Improved
-* Design of **About** window was simplified for better performance.
+* Design of the **About** window was simplified for better performance.
 ### Fixed
-* App now correctly working on systems with **.NET Framework v4.6.1** and higher.
+* App now correctly working on the systems with **.NET Framework v4.6.1** and higher.
 * Bug with incorrect file name when creating a new file.
 
 
