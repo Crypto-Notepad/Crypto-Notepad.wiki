@@ -138,7 +138,7 @@ _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 ### Added
 * Drag and Drop file to editor support. [#2](https://github.com/Sigmanor/Crypto-Notepad/issues/2)
 * Highlight **URLs** and **email** links. (Hold **SHIFT** key to open links) [#3](https://github.com/Sigmanor/Crypto-Notepad/issues/3)
-* Auto save on lock.
+* Auto save file on editor lock.
 ### Improved
 * Text selection behavior was changed.
 
