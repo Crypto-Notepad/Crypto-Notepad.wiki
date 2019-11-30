@@ -142,7 +142,8 @@ _Thank for help to - [h5p9sl](https://github.com/h5p9sl)_
 * `fixed` Text cursor (caret) is changing position on file saving [#8](https://github.com/Sigmanor/Crypto-Notepad/issues/8)
 
 ## v1.1.1 (2017-05-31)
-* `fixed` Overflow during arithmetical operation [#6](https://github.com/Sigmanor/Crypto-Notepad/issues/6)
+### Fixed
+* Overflow during arithmetical operation [#6](https://github.com/Sigmanor/Crypto-Notepad/issues/6)
 
 ## v1.1.0 (2017-02-10)
 ### Added
