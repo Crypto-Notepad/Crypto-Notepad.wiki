@@ -86,7 +86,7 @@
 * Able to disable functionality of **Insert** keyboard button [#25](https://github.com/Sigmanor/Crypto-Notepad/issues/25)
 * **TAB** button functionality in editor.
 ### Improved
-* `Text search. Now it more like in windows notepad.
+* Text search. Now it more like in windows notepad.
 * Minor design changes.
 ### Fixed
 * Wrong behavior after try to close app [#22](https://github.com/Sigmanor/Crypto-Notepad/issues/22)
