@@ -120,7 +120,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | ------ | ------ |
 | F1 | Open documentation|
 | Ctrl + Q | Exit app |
-| Ctrl + Alt + K | Open change password window |
+| Ctrl + Alt + K | Change password |
 | Ctrl + L | Lock current file|
 | Ctrl + Alt + S | Open settings window|
 | Ctrl + F | Open search panel |
