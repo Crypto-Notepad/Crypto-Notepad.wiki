@@ -7,7 +7,7 @@
 * From window where you entering the password, or from **Change Password** window, by pressing the button ![button](https://i.imgur.com/r9T804i.png)
 
 ### Description
-After opening the window, 10 passwords are automatically generated. All values that you change in this window will be saving after closing the window.
+After opening the window, **10** passwords are automatically generated. All values that you change in this window will be saving after closing the window.
 
 | Button | Description |
 | ------ | ------ |
