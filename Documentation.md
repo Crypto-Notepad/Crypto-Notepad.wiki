@@ -17,7 +17,7 @@ After opening the window, **10** passwords are automatically generated. All valu
 | Clear |  Deleting all generated passwords from the list |
 
 ### Requirements for generating a password
-* **Password length** must be between **8** and **128** characters long.
+* **Password length** must be between **4** and **256** characters long.
 * **Number of strings** must be between **1** and **1000**.
 * At least one character type must be selected.
 
@@ -160,4 +160,4 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 ![settings window](https://i.imgur.com/CziMCZR.png)<br>
 ![change password window](https://i.imgur.com/u4Sd4Ui.png)
 ![enter password window](https://i.imgur.com/bS1Tev6.png)<br>
-![password generator](https://i.imgur.com/8Vyb5fH.png)
+![password generator](https://i.imgur.com/iCncf3b.png)
