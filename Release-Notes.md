@@ -2,10 +2,10 @@
 ### Added
 * Auto lock if the app is inactive [#48](https://github.com/Sigmanor/Crypto-Notepad/issues/48)
 * Able to make editor readonly.
-* Readonly indicator in status panel.
-* Word wrap indicator in status panel.
+* Readonly indicator in the status panel.
+* Word wrap indicator in the status panel.
 * Auto-clear clipboard after copy text from the editor.
-* Able to clear clipboard manually from **Edit** main menu.
+* Able to clear clipboard manually from the **Edit** main menu.
 
 ### Improved
 * When app is minimized, editor text is hidden in windows thumbnail previews ([how it looks](https://i.imgur.com/qX9sYfP.png)).
