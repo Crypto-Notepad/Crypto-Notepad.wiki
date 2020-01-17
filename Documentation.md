@@ -100,6 +100,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Size | Size label visibility |
 | Readonly | Readonly label visibility |
 | Word wrap | Word wrap label visibility |
+| Clipboard | Clipboard clear progress bar |
 
 
 ###  Editor
@@ -112,7 +113,8 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Border | Editor left padding size |
 | Padding-left | Size of the left padding |
 | Open links with | Set the hotkey for open the links |
-| Insert key | Enable/Disable **Ins** key functionality|
+| Insert key | Enable/Disable **Ins** key functionality |
+| Clipboard auto-clear time | Auto-clear timeout, in seconds |
 
 
 ### Encryption
