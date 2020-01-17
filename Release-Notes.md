@@ -4,7 +4,7 @@
 * Able to make editor readonly.
 * Readonly indicator in status panel.
 * Word wrap indicator in status panel.
-* Auto-clear clipboard after copy text from editor.
+* Auto-clear clipboard after copy text from the editor.
 * Able to clear clipboard manually from **Edit** main menu.
 
 ### Improved
