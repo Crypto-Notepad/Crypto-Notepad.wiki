@@ -100,7 +100,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Size | Size label visibility |
 | Readonly | Readonly label visibility |
 | Word wrap | Word wrap label visibility |
-| Clipboard | Clipboard clear progress bar |
+| Clipboard | Clipboard auto-clear progress bar |
 
 
 ###  Editor
