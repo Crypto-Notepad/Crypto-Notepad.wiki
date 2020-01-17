@@ -4,7 +4,7 @@
 * Able to make editor readonly.
 * Readonly indicator in the status panel.
 * Word wrap indicator in the status panel.
-* Auto-clear clipboard at app close.
+* Auto-clear clipboard on app close.
 * Auto-clear clipboard after copy text from the editor.
 * Able to clear clipboard manually from the **Edit** main menu.
 
