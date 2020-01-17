@@ -4,6 +4,7 @@
 * Able to make editor readonly.
 * Readonly indicator in status panel.
 * Word wrap indicator in status panel.
+* Auto-clear clipboard after copy text from editor.
 
 ### Improved
 * When app is minimized, editor text is hidden in windows thumbnail previews ([how it looks](https://i.imgur.com/qX9sYfP.png)).
