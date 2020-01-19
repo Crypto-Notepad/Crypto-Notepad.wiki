@@ -43,6 +43,8 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Auto check updates on startup | Enable/disable automatic check for updates at startup |
 | Close to tray | Hide app to system tray on app closing |
 | Single instance | Allow only a single instance of app to be running |
+| Clear clipboard on app exit | Allow to clear clipboard on app exit |
+
 
 #### Integration
 
@@ -68,6 +70,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | ------ | ------ |
 | Visible | Main menu visibility |
 | Menu icons | Main menu icons visibility |
+| Shortcut keys | Enable/Disable main menu shortcut keys |
 
 #### Toolbar
 
