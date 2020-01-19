@@ -9,12 +9,14 @@
 * Able to clear clipboard manually from the **Edit** main menu.
 * Able to disable all shortcut keys.
 
-
 ### Improved
 * Remapped some shortcut keys [#49](https://github.com/Sigmanor/Crypto-Notepad/issues/49)
 * When app is minimized, editor text is hidden in windows thumbnail previews ([how it looks](https://i.imgur.com/qX9sYfP.png)).
 * Categories in **Settings** window was reorganized.
 * Now all main menu items have hotkeys.
+
+### Fixed
+* Shortcut keys doesn't work or worked when it's not necessary.
 
 
 ## v1.6.5 (2019-12-12)
