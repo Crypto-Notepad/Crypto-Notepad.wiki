@@ -169,7 +169,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Ctrl + Del | Clear editor content |
 | Ctrl + W | Word wrap |
 | Ctrl + R | Read-only |
-| Ctrl + Shift + C | Clear Clipboard |
+| Ctrl + D | Clear Clipboard |
 
 
 ## FAQ
