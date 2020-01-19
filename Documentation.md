@@ -169,6 +169,8 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Ctrl + Del | Clear editor content |
 | Ctrl + W | Word wrap |
 | Ctrl + R | Read-only |
+| Ctrl + Shift + C | Clear Clipboard |
+
 
 ## FAQ
 * `What encryption values I need to use?`
