@@ -1,4 +1,4 @@
-## v1.6.6 ( unreleased yet)
+## v1.6.6 (2020-01-20)
 ### Added
 * Auto lock if the app is inactive [#48](https://github.com/Sigmanor/Crypto-Notepad/issues/48)
 * Able to make editor readonly.
