@@ -3,5 +3,5 @@
 ## Possible project statuses
 
 * `Active` - Adding new features, improving existing features, fixing bugs.
-* `Suspended` - Adding simple new features, small improvements, critical bugs fixing.
+* `Suspended` - Adding new simple features, small improvements, critical bugs fixing.
 * `Retired` - Project development stopped.
