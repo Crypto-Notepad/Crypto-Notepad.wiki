@@ -1,3 +1,10 @@
+## v1.6.7 (2020-08-08)
+### Improved
+* Buttons in the **Password generator** window was swapped.
+### Fixed
+* Editor text was not displayed when the window is maximized from the thumbnail preview.
+
+
 ## v1.6.6 (2020-01-20)
 ### Added
 * Auto lock if the app is inactive [#48](https://github.com/Sigmanor/Crypto-Notepad/issues/48)
