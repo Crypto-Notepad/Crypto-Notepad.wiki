@@ -1,6 +1,6 @@
 ## v1.6.7 (2020-08-08)
 ### Added
-* Official app website is placed now at https://crypto-notepad.github.io/
+* From now on the official website of the app is hosted on https://crypto-notepad.github.io/
 ### Improved
 * Buttons in the **Password generator** window was swapped.
 ### Fixed
