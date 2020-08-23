@@ -1,3 +1,15 @@
+## v1.6.8 (2020-09-??)
+### Added
+* Optional able to open all files except ***.cnp** without message **Try to decrypt file?** [#52](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/52)
+* Menu item and toolbar icon **Try to decrypt**.
+
+### Improved
+* Some items of the main menu become inactive when it's not necessary to use.
+
+### Fixed
+* Minor bugs while file open.
+
+
 ## v1.6.7 (2020-08-08)
 From now on the official website of the app is hosted on https://crypto-notepad.github.io/
 ### Improved
