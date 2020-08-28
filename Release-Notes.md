@@ -4,10 +4,10 @@
 * Menu item and toolbar icon **Try to decrypt**.
 
 ### Improved
-* Some items of the main menu become inactive when it's not necessary to use.
+* Now some items of the main menu become inactive when it's not necessary to use.
 
 ### Fixed
-* Minor bugs while file open.
+* Minor bugs when files open.
 
 
 ## v1.6.7 (2020-08-08)
