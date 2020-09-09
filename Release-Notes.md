@@ -1,4 +1,4 @@
-## v1.6.8 (2020-09-??)
+## v1.6.8 (2020-09-09)
 ### Added
 * Optional able to open all files except ***.cnp** without message **Try to decrypt file?** [#52](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/52)
 * Menu item and toolbar icon **Try to decrypt**.
