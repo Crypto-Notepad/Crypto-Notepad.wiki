@@ -1,3 +1,8 @@
+## v1.6.9 (2021-01-??)
+### Added
+* Now settings from the ***Integration*** section will be applied at the app start, if settings file was imported.
+
+
 ## v1.6.8 (2020-09-09)
 ### Added
 * Optional able to open all files except ***.cnp** without message **Try to decrypt file?** [#52](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/52)
