@@ -1,5 +1,5 @@
 ## v1.6.9 (2021-01-??)
-### Added
+### Improved
 * Now settings from the ***Integration*** section will be applied at the app start, if settings file was imported.
 
 
