@@ -16,7 +16,7 @@ Here is some parameters with description (not all, because some of them was comp
 | RichBackColor | editorBackColor | Editor background color |
 | ShowToolbar | toolbarVisible| Toolbar visibility |
 | RichTextSize| editorFont | Parameter was created for saving font size. <br>Now this parameter storing font name and font size |
-| RichForeColor | editroFontColor | Editor font color |
+| RichForeColor | editorForeColor | Editor font color |
 | AssociateCheck| explorerAssociate | Associate *.cnp with app |
 | WindowState| windowState | State of window (Maximized/Normal) |
 | WindowSize| windowSize | Size of main window |
