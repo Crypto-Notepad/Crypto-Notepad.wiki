@@ -1,4 +1,7 @@
 ## v1.6.9 (2021-??-??)
+### Added
+* Able to reset window location from tray menu.
+
 ### Improved
 * Now settings from the ***Integration*** section will be applied at the app start, if settings file was imported.
 
