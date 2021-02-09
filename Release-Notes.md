@@ -8,6 +8,9 @@
 * If app is out of screen bounds at the start, window location will be reset automatically.
 * Now settings from the **Integration** section will be applied at the app start, if settings file was imported.
 
+### Fixed
+* Bugs with some settings load.
+
 
 ## v1.6.8 (2020-09-09)
 ### Added
