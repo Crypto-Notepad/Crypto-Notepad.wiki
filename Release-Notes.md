@@ -1,11 +1,11 @@
 ## v1.6.9 (2021-??-??)
 ### Added
 * New items in tray menu.
-* Able to reset window location from tray menu.
+* Able to reset window location (from tray menu).
 * Able to enable tray menu without enabling **Minimize to tray/Close to tray** settings.
 
 ### Improved
-* If app is out of screen bounds at the start, window location will be reset automatically.
+* If app is completely out off screen at the start, window location will be reset automatically.
 * Now settings from the **Integration** section will be applied at the app start, if settings file was imported.
 
 ### Fixed
