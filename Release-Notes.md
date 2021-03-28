@@ -9,7 +9,7 @@
 * Now settings from the **Integration** section will be applied at the app start, if settings file was imported.
 
 ### Fixed
-* Connection error in updater (so maybe you need download this release manually).
+* Connection error in updater (so maybe you need [download](https://github.com/Crypto-Notepad/Crypto-Notepad/releases/download/v1.6.9/Crypto.Notepad.zip) this release manually).
 * Bugs with some settings load.
 
 
