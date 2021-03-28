@@ -1,4 +1,4 @@
-## v1.6.9 (2021-??-??)
+## v1.6.9 (2021-03-28)
 ### Added
 * New items in tray menu.
 * Able to reset window location (from tray menu).
