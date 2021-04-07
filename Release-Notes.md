@@ -1,3 +1,12 @@
+## v1.6.10 (2021-??-??)
+### Added
+* Paste Board function [#53](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/53)
+
+### Fixed
+* Bug with disappearing text after showing app from the tray.
+* Bug when after file locking was possible to open app settings from the app tray menu.
+
+
 ## v1.6.9 (2021-03-28)
 ### Added
 * New items in tray menu.
