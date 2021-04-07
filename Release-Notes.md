@@ -1,4 +1,4 @@
-## v1.6.10 (2021-??-??)
+## v1.7.0 (2021-??-??)
 ### Added
 * Paste Board function [#53](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/53)
 
