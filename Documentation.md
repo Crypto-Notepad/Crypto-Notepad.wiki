@@ -193,8 +193,8 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 
 ## Screenshots
 
-![main window](https://i.imgur.com/0vkocxW.png)<br>
-![settings window](https://i.imgur.com/RaVGsts.gif)<br>
-![change password window](https://i.imgur.com/NUNB2wg.png)
-![enter password window](https://i.imgur.com/vlPiiav.png)<br>
-![password generator](https://i.imgur.com/vHfknEu.png)
+![main window](https://i.imgur.com/ESuq8om.png)<br>
+![settings window](https://i.imgur.com/rlsP3xr.png)<br>
+![change password window](https://i.imgur.com/zpKLDmv.png)
+![enter password window](https://i.imgur.com/qek24rM.png)<br>
+![password generator](https://i.imgur.com/ncyfmGi.png)
