@@ -1,3 +1,11 @@
+## v1.7.1 (2022-05-22)
+### Added
+* Date time insert [#53](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/56)
+
+### Improved
+* Increased font size in password enter windows.
+
+
 ## v1.7.0 (2021-04-11)
 ### Added
 * Paste Board function [#53](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/53)
