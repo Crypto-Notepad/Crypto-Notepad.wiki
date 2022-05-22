@@ -173,6 +173,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Ctrl + W | Word wrap |
 | Ctrl + R | Read-only |
 | Ctrl + D | Clear Clipboard |
+| F5 | Insert Date/Time |
 
 
 ## FAQ
