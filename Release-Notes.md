@@ -3,7 +3,7 @@
 * Date time insert [#53](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/56)
 
 ### Improved
-* Increased font size in password enter windows.
+* Increased font size for some password inputs.
 
 
 ## v1.7.0 (2021-04-11)
