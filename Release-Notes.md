@@ -1,6 +1,6 @@
 ## v1.7.2 (2022-05-30)
 ### Fixed
-* Date/time was always inserted in the end of text
+* Date/time was always inserted in the end of text.
 
 
 ## v1.7.1 (2022-05-22)
