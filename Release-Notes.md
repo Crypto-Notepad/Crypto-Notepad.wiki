@@ -1,3 +1,8 @@
+## v1.7.2 (2022-05-30)
+### Fixed
+* Date/time was always inserted in the end of text
+
+
 ## v1.7.1 (2022-05-22)
 ### Added
 * Date time insert [#53](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/56)
