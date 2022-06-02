@@ -177,7 +177,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 
 
 ## FAQ
-* `I got message that app is contain virus`
+* `I got warning that app is contain virus`
 <br>Crypto Notepad is an open source app, if you download it from the official website and you see such warning, then it false warning.
 
 * `What encryption values I need to use?`
