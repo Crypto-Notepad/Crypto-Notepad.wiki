@@ -1,1 +1,1 @@
-Moved to https://github.com/Crypto-Notepad/Crypto-Notepad/projects/2
+Moved to https://github.com/orgs/Crypto-Notepad/projects/2
