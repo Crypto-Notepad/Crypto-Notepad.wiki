@@ -16,9 +16,9 @@ After opening the window, **10** passwords are automatically generated. All valu
 | Copy All | Copy to clipboard all genrated passwords from the list |
 | Clear |  Deleting all generated passwords from the list |
 
-### Requirements for generating a password
+### Password limits 
 * **Password length** must be between **4** and **256** characters long.
-* **Number of strings** must be between **1** and **1000**.
+* **Number of characters** must be between **1** and **1000**.
 * At least one character type must be selected.
 
 
