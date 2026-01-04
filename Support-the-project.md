@@ -14,6 +14,5 @@ ltc1q3uge606lfxrf7meqlvgztpnmcp0phls8pdekmd
 ```
 
 **Paypal** 
-```
+
 [[text](https://www.paypal.com/donate/?hosted_button_id=JD8VFJT82ZY66)](https://www.paypal.com/donate/?hosted_button_id=JD8VFJT82ZY66)
-```
