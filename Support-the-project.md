@@ -1,3 +1,4 @@
-**Bitcoin** - `17ke3H9hSV4FxNZL8NYCq6dv7cxC6Bj4NG`  <br>
-**Ethereum** - `0xeca3d94e41a6c9cc00df528cc797751f986cc6e1`  <br>
+**Bitcoin** - `bc1q4lws72umzh0qwrh4rf0wfsgwxa9phlhsey5cnk`  <br>
+**Ethereum** - `0x2f2a122DF1Cb2343D2d49a41C837e2A6BDdcf28b`  <br>
+**LTC** - `ltc1q3uge606lfxrf7meqlvgztpnmcp0phls8pdekmd `  <br>
 **Paypal** - https://www.paypal.com/donate/?hosted_button_id=JD8VFJT82ZY66
