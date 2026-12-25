@@ -1,3 +1,11 @@
+## v1.7.4 (2026-12-25)
+### Added
+* Message at the app start if **.NET Framework 4.8** is not installed.
+
+### Improved
+* App now uses **.NET Framework 4.8**. Windows 7 SP1 and higher is still supported.
+
+
 ## v1.7.3 (2022-09-09)
 ### Improved
 * Changed build configuration. App will no longer be [detected](https://www.virustotal.com/gui/file/c20a56bda8319ea5245f2af9a03044a8e1ed91fb2c8c7c0e34bb0e3bec19b26e) as trojan (I hope).
