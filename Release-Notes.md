@@ -1,3 +1,22 @@
+## v2.0.0 (2026-12-25)
+> Files saved by this version can't be opened in older versions, they show **Invalid key!** even if the password is right. Update the app on all your computers. Files saved by older versions can still be opened, and are converted to the new format when you save or lock them.
+
+### Added
+* Optional **key file** in addition to the password [#67](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/67)
+* **Remember the location of the last key file** setting, disabled by default [#67](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/67)
+
+### Improved
+* New password has to be typed twice in the **Change Password** window
+* Passwords are much harder to guess: the encryption key is made from the password with **Argon2id** [#105](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/105)
+* Files are always encrypted with **AES-256** [#105](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/105)
+* App detects files that were damaged or changed by someone [#104](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/104)
+* Everything needed to open a file, except the password and the key file, is stored in the file. Parameters in **Settings > Encryption** are used only for files saved by older versions [#103](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/103)
+
+### Fixed
+* Error when the clipboard is used by another program
+* Wrong window title after encrypting from the Windows context menu
+
+
 ## v1.8.0 (2026-12-25)
 ### Added
 * Optional able to save all files except ***.cnp** without encryption [#66](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/66)
