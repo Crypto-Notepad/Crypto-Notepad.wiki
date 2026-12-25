@@ -45,6 +45,8 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Single instance | Allow only a single instance of app to be running |
 | Tray menu | Enable tray icon with menu. |
 | Open all files except *.cnp like unencrypted | Allow to open all files except *.cnp without message "Try to decrypt file?" |
+| Save all files except *.cnp without encryption | Save text files without a password. Files with the *.cnp extension are always encrypted |
+| Browse to the app folder when opening files | **File > Open** starts in the folder where the app is stored |
 | Clear clipboard on app exit | Allow to clear clipboard on app exit |
 
 
@@ -117,6 +119,7 @@ All setting are stored in `CryptoNotepad.settings` file. It's created after firs
 | Font style | Editor font style |
 | Border | Editor left padding size |
 | Padding-left | Size of the left padding |
+| Tab width | Width of the tab character, in characters |
 | Open links with | Set the hotkey for open the links |
 | Insert key | Enable/Disable **Ins** key functionality |
 | Clipboard auto-clear time | Auto-clear timeout, in seconds |

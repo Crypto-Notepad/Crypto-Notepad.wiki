@@ -1,3 +1,33 @@
+## v1.8.0 (2026-12-25)
+### Added
+* Optional able to save all files except ***.cnp** without encryption [#66](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/66)
+* **Recent Files** in the **File** menu [#64](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/64)
+* Password confirmation when a password is set for a file [#64](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/64)
+* **Tab width** setting [#70](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/70)
+* Optional able to browse to the app folder when opening files [#63](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/63)
+
+### Improved
+* **Check for Updates** shows the result in a message [#65](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/65)
+* **About** window is easier to read [#64](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/64)
+* **Encrypt** in the Windows context menu doesn't touch files that are not text, and asks before replacing an existing file [#86](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/86)
+* If a file can't be opened or saved, a message explains why, and the app can still be used [#89](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/89)
+* **Use as Paste Board** no longer has a shortcut, because it was the same as for **Change Password** [#91](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/91)
+
+### Fixed
+* Bugs when text could be lost:
+  * Encrypting from the Windows context menu [#86](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/86)
+  * Unlocking a file after **Save As** [#78](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/78)
+  * Saving a plain text file on exit or with **Save & Close File** [#81](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/81)
+  * Auto lock on minimize [#82](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/82)
+  * Exit after changing the text direction or deleting all the text [#87](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/87)
+  * Saving with wrong password iterations [#89](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/89)
+* App window couldn't be restored from the tray after saving a file in the prompt [#88](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/88)
+* Current file lost its password after opening another file was cancelled [#90](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/90)
+* **Delete** key and **Ctrl+Shift+P** didn't always work [#91](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/91)
+* Text could be changed in the **Readonly** mode [#92](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/92)
+* Error when copying if the clipboard auto-clear time was not a number [#93](https://github.com/Crypto-Notepad/Crypto-Notepad/issues/93)
+
+
 ## v1.7.4 (2026-12-25)
 ### Added
 * Message at the app start if **.NET Framework 4.8** is not installed.
