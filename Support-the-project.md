@@ -1,6 +1,6 @@
 **BTC**
 ```
-bc1q4lws72umzh0qwrh4rf0wfsgwxa9phlhsey5cnk
+bc1q3h3g3nf7wh0fxr2wspsl8zq9w33nupvz3646kz
 ```
 
 **ETH** 
@@ -10,7 +10,7 @@ bc1q4lws72umzh0qwrh4rf0wfsgwxa9phlhsey5cnk
 
 **LTC** 
 ```
-ltc1q3uge606lfxrf7meqlvgztpnmcp0phls8pdekmd
+ltc1qy2ywhtwng55lf9764vlxd5hazlqd0ehaafujh7
 ```
 
 **Paypal**  
